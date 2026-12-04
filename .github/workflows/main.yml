@@ -11,3 +11,7 @@ jobs:
     steps:
      - name: Print a welcome message
        run: echo "Welcome to our first GitHub Actions Workflow"
+     - name: checkout repository
+       run: actions/checout@v7.0.1
+     - name: list repository files
+       run: ls -la
